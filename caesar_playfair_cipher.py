@@ -1,4 +1,15 @@
+"""
+Project : Caesar and Playfair Cipher
 
+Author  : Fizza Hussain
+
+Description:
+This project implements two classical cryptographic algorithms:
+1. Caesar Cipher
+2. Playfair Cipher
+
+Language : Python 3
+"""
 import string
 
 # Caesar Cipher
@@ -88,3 +99,5 @@ elif choice == 'playfair':
         print("Result:", playfair_decrypt(text, matrix))
 else:
     print("Invalid choice.")
+    if __name__ == "__main__":
+    main()
