@@ -35,9 +35,7 @@ Caesar-Playfair-Cipher/
 ├── caesar_playfair_cipher.py
 ├── README.md
 ├── Caesar_and_Playfair_Report.docx
-├── requirements.txt
-├── LICENSE
-└── .gitignore
+
 ```
 
 ---
